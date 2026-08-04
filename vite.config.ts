@@ -34,7 +34,9 @@ export default defineConfig({
       '@': path.resolve(__dirname, './src'),
     },
   },
-
+// GitHub Pages: https://vvenilina.github.io/Portfolio/
+// CI sets VITE_BASE_PATH=/Portfolio/ automatically.
+const base = process.env.VITE_BASE_PATH ?? '/'
   // File types to support raw imports. Never add .css, .tsx, or .ts files to this.
   assetsInclude: ['**/*.svg', '**/*.csv'],
 })

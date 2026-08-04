@@ -1,0 +1,7 @@
+/* Remap Figma-export font family names to loaded Google Fonts */
+[class*='DM_Sans'] {
+  font-family: 'DM Sans', sans-serif;
+}
+[class*='Cormorant_Garamond'] {
+  font-family: 'Cormorant Garamond', serif;
+}
